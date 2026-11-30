@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 214,
       "digest": null,
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2022-11-08T01:56:22Z",
       "updated_at": "2022-11-08T01:56:22Z",
       "browser_download_url": "https://github.com/oppiliappan/eva/releases/download/v0.3.1/eva.d"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2258944,
       "digest": null,
-      "download_count": 915,
+      "download_count": 922,
       "created_at": "2022-11-08T01:56:22Z",
       "updated_at": "2022-11-08T01:56:22Z",
       "browser_download_url": "https://github.com/oppiliappan/eva/releases/download/v0.3.1/eva.exe"
